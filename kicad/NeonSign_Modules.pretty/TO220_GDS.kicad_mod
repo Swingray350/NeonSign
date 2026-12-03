@@ -1,0 +1,75 @@
+(footprint "TO220_GDS"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "TO-220-3 vertical 2.54mm pitch (1:G, 2:D, 3:S)")
+
+  (property "Reference" "REF**" (at 0 -3.6 0)
+    (layer "F.SilkS")
+    (uuid "08e802db-cc5f-43d0-b6c4-a544340cea0b")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "TO220_GDS" (at 0 3.4 0)
+    (layer "F.Fab")
+    (uuid "8252fa01-694d-4c24-bd71-4bdcb4b0c36c")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "8bf6a1e3-1f7e-4fd1-b410-8bd8a2cedf8f")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -5.3 -2.8)
+    (end 5.3 2.5)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "1ee58a29-4d68-4ee8-a353-4c2c74510c9f")
+  )
+
+  (fp_rect
+    (start -5 -2.5)
+    (end 5 2.2)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "44bbe471-1cd8-4cd2-a0dd-038ef9445132")
+  )
+
+  (fp_rect
+    (start -4.8 -2.3)
+    (end 4.8 2)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "4a32d2f3-c377-48a5-8525-2261cadbf37e")
+  )
+
+  (pad "1" thru_hole rect
+    (at -2.54 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "fa9219a3-d179-4b1f-862d-96fb76b3ce46")
+  )
+
+  (pad "2" thru_hole circle
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "b55d0762-b509-4b70-9cb3-933fcf1da414")
+  )
+
+  (pad "3" thru_hole circle
+    (at 2.54 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "fadc6dc9-4152-45d7-9462-eb0fb1e6ff8b")
+  )
+
+)

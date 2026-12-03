@@ -1,0 +1,124 @@
+(footprint "MAX98357A_Module"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "MAX98357A I2S Amp Breakout Module (7-pin 2.54mm + 2-pin 5.08mm SPK)")
+  (tags "MAX98357A I2S amp module THT")
+
+  (property "Reference" "REF**" (at 0 -11 0)
+    (layer "F.SilkS")
+    (uuid "577b31db-7817-4946-98b9-81c9fc3ba7f3")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "MAX98357A_Module" (at 0 11 0)
+    (layer "F.Fab")
+    (uuid "4b967143-6018-458f-9cd3-6851d070ad48")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "fe91e21e-0416-4f58-bf88-7394cae37bc6")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -10 -10)
+    (end 10 10)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "92ae94e3-4f82-467d-ac0c-bb7b98961629")
+  )
+
+  (fp_rect
+    (start -9.5 -9.5)
+    (end 9.5 9.5)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "a6e49b41-bb10-496f-83a5-609e955e2347")
+  )
+
+  (fp_rect
+    (start -9.5 -9.5)
+    (end 9.5 9.5)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "e1b9e5ab-79c2-40c6-931e-2aa097868a7a")
+  )
+
+  (pad "1" thru_hole rect
+    (at -7.62 -7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "97ba5523-8446-4aec-8d7d-052245b69456")
+  )
+
+  (pad "2" thru_hole circle
+    (at -7.62 -5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ddbb95aa-89d6-4e2e-b229-55f43d7136d1")
+  )
+
+  (pad "3" thru_hole circle
+    (at -7.62 -2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ef630c23-71d6-48a7-a3f7-a4793808846a")
+  )
+
+  (pad "4" thru_hole circle
+    (at -7.62 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f2e81e31-3e9d-4355-825a-ad22d6b65955")
+  )
+
+  (pad "5" thru_hole circle
+    (at -7.62 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "a9e7f1bc-c10d-463f-8434-d45d1f418736")
+  )
+
+  (pad "6" thru_hole circle
+    (at -7.62 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f68c0e7d-b055-46cd-acd0-22879de684d9")
+  )
+
+  (pad "7" thru_hole circle
+    (at -7.62 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "79e881f7-2773-4b79-810e-d2f20f7ecf70")
+  )
+
+  (pad "8" thru_hole circle
+    (at 7.62 -2.54)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "38585bdb-88c7-4288-acbb-5a37c035a520")
+  )
+
+  (pad "9" thru_hole circle
+    (at 7.62 2.54)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f3a4e90b-ab89-4a88-9c6d-c94c5f4ab69c")
+  )
+
+)

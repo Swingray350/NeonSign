@@ -1,0 +1,67 @@
+(footprint "R_Axial_P1016"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "1/4W axial resistor 10.16mm pitch")
+
+  (property "Reference" "REF**" (at 5.08 -2.4 0)
+    (layer "F.SilkS")
+    (uuid "19113c7d-ca11-43ec-b4d4-68960203a23a")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "R_Axial_P1016" (at 5.08 2.4 0)
+    (layer "F.Fab")
+    (uuid "d28951b2-339d-46f0-89d3-d7956bf16698")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "7d8f8383-4791-4051-8c45-3b05af4118bb")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.2 -1.6)
+    (end 11.36 1.6)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "8cc9b9c6-88c7-43b0-9b07-bae68d4d0f6d")
+  )
+
+  (fp_rect
+    (start 1.8 -1.3)
+    (end 8.36 1.3)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "f94b8671-9772-479e-abf6-8e875ba8fa3e")
+  )
+
+  (fp_rect
+    (start 1.9 -1.2)
+    (end 8.26 1.2)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "e02fade1-ad2d-44bb-b98d-ed7723e93947")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+    (uuid "0dcc87c8-879d-4cc3-9ab6-b7ce550b7b4a")
+  )
+
+  (pad "2" thru_hole circle
+    (at 10.16 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+    (uuid "4bd4e2ab-932f-4339-895d-3dbb492f2d75")
+  )
+
+)

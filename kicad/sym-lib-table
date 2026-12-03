@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "NeonSign_Modules")(type "KiCad")(uri "${KIPRJMOD}/NeonSign_Modules.kicad_sym")(options "")(descr "Project symbols for XIAO ESP32C6 and MAX98357A module"))
+)

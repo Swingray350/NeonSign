@@ -1,0 +1,67 @@
+(footprint "R_Axial_3W_P2032"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "3W axial metal-oxide resistor 20.32mm pitch vertical")
+
+  (property "Reference" "REF**" (at 0 -2.4 0)
+    (layer "F.SilkS")
+    (uuid "e5dd8bf7-151d-40f8-9eae-7650d06ef9c2")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "R_Axial_3W_P2032" (at 0 10.16 0)
+    (layer "F.Fab")
+    (uuid "e8a18cf2-5cb0-4a2c-a5ff-5fd78d65b78f")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "8977ef36-7ed7-46e3-a760-57fa0967f072")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -3.2 -1.4)
+    (end 3.2 21.72)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "94d91afb-5ba8-4395-8d86-2207c8e11154")
+  )
+
+  (fp_rect
+    (start -2.8 2.16)
+    (end 2.8 18.16)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "19880c19-e21d-45d4-a585-e47ad8b31f87")
+  )
+
+  (fp_rect
+    (start -2.7 2.26)
+    (end 2.7 18.06)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "41c28713-6b18-4d5e-b850-549de39fc38b")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "21aac589-0758-47d2-97a3-e7003a8147f5")
+  )
+
+  (pad "2" thru_hole circle
+    (at 0 20.32)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "062ac997-b917-4885-979c-5cdd9097b313")
+  )
+
+)

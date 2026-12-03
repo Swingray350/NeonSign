@@ -1,0 +1,67 @@
+(footprint "C_Disc_P508"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Ceramic disc capacitor P5.08mm")
+
+  (property "Reference" "REF**" (at 0 -2.4 0)
+    (layer "F.SilkS")
+    (uuid "12833dae-9bf6-429f-bdce-9c415bc8eea5")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "C_Disc_P508" (at 0 7.4 0)
+    (layer "F.Fab")
+    (uuid "e9f61f65-e3fa-472a-b8ae-47d2539f44b3")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "defd7f49-e50a-4865-ab01-d2f96bcedaf1")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.8 -1.5)
+    (end 1.8 6.58)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "1849b7a3-643c-42d8-b4ec-09ed49202706")
+  )
+
+  (fp_rect
+    (start -1.5 -1.2)
+    (end 1.5 6.28)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "ad769853-6036-44b8-8441-2619c66ea0e2")
+  )
+
+  (fp_rect
+    (start -1.3 -1)
+    (end 1.3 6.08)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "64f1f557-9038-4917-980c-aa1506a6a3a0")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+    (uuid "98801309-5d2c-4d15-a2ad-0ddd152595d0")
+  )
+
+  (pad "2" thru_hole circle
+    (at 0 5.08)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d82cc089-f791-4a87-a690-732ba77e5fcb")
+  )
+
+)

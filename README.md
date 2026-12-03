@@ -8,11 +8,19 @@ ESP32-C6 を使用してフレキシブルLEDフィラメントおよび砲弾LE
 
 ```text
 .
-├── neon_sign.ino    # ESP32-C6 用 Arduino メインスケッチ
-├── convert_wav.py   # WAV ファイルを sound_data.h に変換する Python スクリプト
-├── buzz.wav         # 音源1 各自用意
-├── spark.wav        # 音源2 各自用意
-└── sound_data.h     # convert_wav.py によって生成される音声データヘッダ
+├── NeonSign.ino                    # ESP32-C6 用 Arduino メインスケッチ
+├── convert_wav.py                  # WAV ファイルを sound_data.h に変換する Python スクリプト
+├── buzz.wav                        # 音源1（各自用意）
+├── spark.wav                       # 音源2（各自用意）
+├── sound_data.h                    # convert_wav.py によって生成される音声データヘッダ
+└── kicad/                          # KiCad 回路図・プロジェクトファイル一式
+    ├── NeonSign.kicad_pro          # KiCad プロジェクトファイル（開く際はこれを指定）
+    ├── NeonSign.kicad_sch          # 回路図ファイル（デフォルト3+1系統）
+    ├── NeonSign.kicad_pcb          # ユニバーサル基板向け実体配線レイアウト（95×72mm / 2.54mmピッチ）
+    ├── NeonSign_Modules.kicad_sym  # カスタムシンボル（XIAO ESP32C6 / MAX98357A）
+    ├── sym-lib-table               # カスタムシンボルライブラリの登録テーブル
+    ├── NeonSign_Modules.pretty/    # 2.54mmピッチ THT カスタムフットプリント一式
+    └── fp-lib-table                # カスタムフットプリントライブラリの登録テーブル
 ```
 
 ---
@@ -27,6 +35,7 @@ ESP32-C6 を使用してフレキシブルLEDフィラメントおよび砲弾LE
 - **ソフトウェア**:
   - Arduino IDE（ESP32 Arduino Core 3.x 系：`ESP_I2S.h` および `ledcAttach` API を使用）
   - Python 3（標準ライブラリ `wave`, `struct` のみ使用するため追加パッケージ不要）
+  - KiCad 10.0（`kicad/` 内の回路図データの閲覧・編集用）
 
 ---
 
@@ -60,9 +69,9 @@ python convert_wav.py
 
 ---
 
-### 3. `neon_sign.ino` の値を任意で変更する
+### 3. `NeonSign.ino` の値を任意で変更する
 
-利用環境や好みに合わせて、`neon_sign.ino` 内の設定値を変更します。
+利用環境や好みに合わせて、`NeonSign.ino` 内の設定値を変更します。
 
 #### ① LED のピン配置・本数 / 個数（`LED_CONFIGS[]`）
 
@@ -105,7 +114,7 @@ const LedConfig LED_CONFIGS[] = {
 
 #### ④ （任意）点滅演出のカスタマイズ
 
-より細かく光り方を調整したい場合は、`neon_sign.ino` 内の `updateNeonChannel()` にある4つの状態ごとの遷移確率・継続時間・輝度範囲を変更できます。
+より細かく光り方を調整したい場合は、`NeonSign.ino` 内の `updateNeonChannel()` にある4つの状態ごとの遷移確率・継続時間・輝度範囲を変更できます。
 
 - `STATE_STABLE`：安定点灯（微かな電圧のゆらぎ）
 - `STATE_FLICKER`：不安定な激しい明滅
@@ -116,6 +125,31 @@ const LedConfig LED_CONFIGS[] = {
 
 ### 4. Arduino IDE で書き込み
 
-1. Arduino IDE で `neon_sign.ino` を開きます（同じフォルダ内の `sound_data.h` も自動で読み込まれます）。
+1. Arduino IDE で `NeonSign.ino` を開きます（同じフォルダ内の `sound_data.h` も自動で読み込まれます）。
 2. ボードマネージャで ESP32 ボード（例：`XIAO_ESP32C6` など使用している ESP32-C6 ボード）を選択します。
 3. コンパイルしてマイコンへ書き込みます。
+
+---
+
+## 回路図（KiCad ファイル）の扱い
+
+### 開き方とファイル管理上の注意
+
+- KiCad 10.0 で **`kicad/NeonSign.kicad_pro`** を開いてください（`.kicad_sch` 単体ではなくプロジェクトファイルから開くことで、プロジェクトローカルのシンボルライブラリが自動的に読み込まれます）。
+- `NeonSign_Modules.kicad_sym`（カスタムシンボル）、`sym-lib-table`、`NeonSign_Modules.pretty/`（2.54mm ピッチ THT カスタムフットプリント一式）、`fp-lib-table` は、`NeonSign.kicad_pro` と同じ `kicad/` フォルダ内に配置したままにしてください。これらを削除・移動すると、回路図や基板上のシンボル・フットプリントが正しく表示されなくなります。
+
+### 収録ファイルの内容
+
+- **`NeonSign.kicad_sch`**: `NeonSign.ino` のデフォルト設定（フィラメント 3 系統 `D0`/`D2`/`D4` ＋ 通常LED 1 系統 `D5`）に対応した回路図です。フィラメント駆動 1 系統分（青枠）と通常LED 1 系統分（緑枠）を枠で囲んで示しているため、本数を増減したい場合は枠のブロック単位で空き GPIO（`D1`, `D3`, `D6`, `D10` 等、LED 合計最大 6 系統まで）へ追加・削除してください。
+- **`NeonSign.kicad_pcb`**: 秋月 B 基板相当（95mm × 72mm、2.54mm グリッド）を想定したユニバーサル基板向けの実体配線レイアウトです（ビア 0 個）。`B.Cu`（裏面）をハンダ面のメイン配線、`F.Cu`（表面）を最小限の部品面ジャンパ線（スター GND バスと `U2` 電源）と見立てています。実際にハンダ付けする際は、KiCad 上で基板表示を反転（Flip board view）するとハンダ面の向きと一致して作業しやすくなります。
+
+### 配線・製作上の注意点
+
+> [!WARNING]
+> - **外部 5V 電源（`VBUS`）と USB-C の同時接続禁止**: ファームウェア書き込みなどで PC と USB-C 接続する際は、必ず外部 5V AC アダプタを取り外してください。
+> - **スピーカー `-`（`SPK-`）の GND 接続禁止**: MAX98357A の出力は BTL（ブリッジ接続）のため、`SPK-` 端子を基板の GND ラインへ接続するとアンプが破損します。
+
+- MAX98357A の `SD` / `GAIN` ピンは未接続（NC）としており、デフォルト動作（モノラルミックス・ゲイン 9 dB）になります。
+- フィラメント電流制限抵抗（10Ω / 2W〜3W、5V 駆動時 約 200 mA / 0.4 W）は発熱するため、基板から 2〜3 mm 浮かせて実装してください。
+- MOSFET 側の大電流 GND とマイコン／I2S 側の GND は、電源入力端子（`J1`）の根元で分岐するスター配線を推奨します。
+- ゲート・プルダウン抵抗（10 kΩ）は、3.3 V 駆動時の分圧を避けるため 100 Ω 抵抗のマイコン側に配置しています。また、`2SK4017` は 4 V 駆動規格品のため、発熱や輝度が気になる場合は 2.5 V 駆動対応の Nch MOSFET への代替も検討してください。

@@ -1,0 +1,26 @@
+# 音源・自動生成ヘッダ（各自で用意・生成する運用）
+buzz.wav
+spark.wav
+sound_data.h
+
+# KiCad ローカル設定・ロック・自動バックアップ・キャッシュ
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+.history/
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+
+# MCP 一時ファイル・DRCレポート
+.mcp-backups/
+*_drc_violations.json
+
+# Python / OS 一時ファイル
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

@@ -1,0 +1,164 @@
+(footprint "XIAO_ESP32C6"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Seeed Studio XIAO ESP32C6 (2.54mm pitch pin sockets, 15.24mm row spacing)")
+  (tags "XIAO ESP32C6 module THT")
+
+  (property "Reference" "REF**" (at 0 -12 0)
+    (layer "F.SilkS")
+    (uuid "4d2a7c09-eeab-4446-8164-d6873855355b")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "XIAO_ESP32C6" (at 0 12 0)
+    (layer "F.Fab")
+    (uuid "fa52040a-777d-464d-921e-bdddca97a815")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "032db767-5f46-459b-969c-f0b60a49489d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -9.5 -11)
+    (end 9.5 11)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "f74b0833-1649-4748-94fd-084f6b3c9f05")
+  )
+
+  (fp_rect
+    (start -8.89 -10.5)
+    (end 8.89 10.5)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "3b573a09-3d2a-4bbc-aa42-aafc98e8e0a4")
+  )
+
+  (fp_rect
+    (start -8.75 -10.5)
+    (end 8.75 10.5)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "e9c91472-ce40-42e0-930a-0e18814a9add")
+  )
+
+  (pad "1" thru_hole rect
+    (at -7.62 -7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "bae8e00c-27e1-43d4-8d3e-63d63c86b936")
+  )
+
+  (pad "2" thru_hole circle
+    (at -7.62 -5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "071beadf-9183-405a-ab38-2c29918ac785")
+  )
+
+  (pad "3" thru_hole circle
+    (at -7.62 -2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "c93bff60-0165-4dcc-870f-1c11656e4efd")
+  )
+
+  (pad "4" thru_hole circle
+    (at -7.62 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d95e048a-29de-48a0-adce-ef25617c728f")
+  )
+
+  (pad "5" thru_hole circle
+    (at -7.62 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "7351263c-9c10-4402-8857-4fe72f572e90")
+  )
+
+  (pad "6" thru_hole circle
+    (at -7.62 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "73bd3ef9-8a27-4cc6-97ba-3aef6f6169bc")
+  )
+
+  (pad "7" thru_hole circle
+    (at -7.62 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8e414f5d-eddf-425f-bc6d-523459bf3aee")
+  )
+
+  (pad "14" thru_hole circle
+    (at 7.62 -7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8052a8df-e689-4c44-9f50-887beee3fb11")
+  )
+
+  (pad "13" thru_hole circle
+    (at 7.62 -5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "41949068-bbe6-4d85-8b2d-8f65a2f8a962")
+  )
+
+  (pad "12" thru_hole circle
+    (at 7.62 -2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ca0770dd-70be-4346-a78d-ddb0a9c6ef3f")
+  )
+
+  (pad "11" thru_hole circle
+    (at 7.62 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "b4b01f6d-d348-4ac2-8e80-9d82294d975f")
+  )
+
+  (pad "10" thru_hole circle
+    (at 7.62 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8feab13b-13d6-4722-8cfa-13c9e457172a")
+  )
+
+  (pad "9" thru_hole circle
+    (at 7.62 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "62cc8914-7d78-4069-9a66-3aecdea75237")
+  )
+
+  (pad "8" thru_hole circle
+    (at 7.62 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "340d875a-013a-4ed2-ad60-51922c05a6c1")
+  )
+
+)
